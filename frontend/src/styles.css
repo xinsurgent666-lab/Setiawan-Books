@@ -1,0 +1,9 @@
+/* Tailwind entry - if you install tailwind, configure per docs.
+   This file includes minimal fallback styles for quick preview. */
+:root{
+  --cream: #FAF5EE;
+  --brown: #5B3A29;
+}
+body{ font-family: Georgia, 'Times New Roman', serif; background: var(--cream); color: var(--brown); margin:0; }
+.bg-cream{ background: var(--cream); }
+.text-brown{ color: var(--brown); }
